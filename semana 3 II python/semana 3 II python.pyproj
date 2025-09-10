@@ -2,15 +2,15 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <SchemaVersion>2.0</SchemaVersion>
-    <ProjectGuid>c2401f68-ce67-452e-bd25-b5136fde210a</ProjectGuid>
+    <ProjectGuid>42e75136-1258-45c5-9724-6233a04d1aa5</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>semana_3_python.py</StartupFile>
+    <StartupFile>semana 3 II PY.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
-    <Name>semana 3 python</Name>
-    <RootNamespace>semana 3 python</RootNamespace>
+    <Name>semana 3 II python</Name>
+    <RootNamespace>semana 3 II python</RootNamespace>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -21,7 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="semana_3_python.py" />
+    <Compile Include="semana 3 II PY.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
   <!-- Uncomment the CoreCompile target to enable the Build command in

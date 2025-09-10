@@ -5,3 +5,11 @@ C:\Users\UPN\Desktop\xdd\semana 3 II\obj\Debug\semana 3 II.csproj.AssemblyRefere
 C:\Users\UPN\Desktop\xdd\semana 3 II\obj\Debug\semana 3 II.csproj.CoreCompileInputs.cache
 C:\Users\UPN\Desktop\xdd\semana 3 II\obj\Debug\semana 3 II.exe
 C:\Users\UPN\Desktop\xdd\semana 3 II\obj\Debug\semana 3 II.pdb
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\bin\Debug\semana 3 II.exe.config
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\bin\Debug\semana 3 II.exe
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\bin\Debug\semana 3 II.pdb
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\obj\Debug\semana 3 II.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\obj\Debug\semana 3 II.exe.config
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\obj\Debug\semana 3 II.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\obj\Debug\semana 3 II.exe
+C:\Users\USUARIO\Desktop\semana 4 II\SEMANA_3\obj\Debug\semana 3 II.pdb
